@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   # push:
   schedule:
-    - cron: 4 16 * * *
+    - cron: 9 16 * * *
 jobs:
   run:
     runs-on: ubuntu-latest
