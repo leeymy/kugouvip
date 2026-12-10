@@ -6,7 +6,6 @@ GitHub Actions 实现 `酷狗概念VIP` 自动签到
 支持手机号登录(一个手机号绑定多个账号无法登录,见 [多账号登录问题](https://github.com/MakcRe/KuGouMusicApi/issues/51))和二维码登录(推荐)
 
 账号密码登录要验证，太垃圾
-
 > 注意：登录可能会过期，若签到失败可以尝试重新登录
 
 ## 免责声明
